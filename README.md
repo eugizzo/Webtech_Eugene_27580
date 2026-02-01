@@ -94,6 +94,9 @@ mvn tomcat7:run
    - **Strong password:** Enter a password with 8 or more characters (e.g., "myPassword123")
      - Expected response: "Welcome john"
 
+     <img width="1920" height="1080" alt="Screenshot (664)" src="https://github.com/user-attachments/assets/31a35c86-861b-4b67-aa39-0f49fc7e0745" />
+
+
 ### Testing Assignment 2 (Redirect Servlet)
 
 1. Navigate to: `http://localhost:8080/servlet-assignments/redirect.html`
