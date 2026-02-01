@@ -6,7 +6,7 @@ This project contains two servlet-based web applications for learning servlet fu
 
 ```
 servlet-assignments/
-├── pom.xml                          # Maven configuration
+├── pom.xml                          
 ├── src/
 │   ├── main/
 │   │   ├── java/
@@ -77,17 +77,10 @@ Run the application directly with Maven:
 mvn tomcat7:run
 ```
 
-The application will be available at: `http://localhost:8080/servlet-assignments`
-
-### Option 2: Manual Deployment
-
-1. Deploy the WAR file to Tomcat:
-   - Copy `target/servlet-assignments.war` to `$CATALINA_HOME/webapps/`
-   - Restart Tomcat
-
 2. Access the application:
    - `http://localhost:8080/servlet-assignments/login.html` (Assignment 1)
    - `http://localhost:8080/servlet-assignments/redirect.html` (Assignment 2)
+
 
 ## Testing the Assignments
 
@@ -108,51 +101,4 @@ The application will be available at: `http://localhost:8080/servlet-assignments
 3. Click the "Fetch (Redirect to Google)" button
 4. Expected behavior: Browser redirects to Google Search with your query
    - Example: `https://www.google.com/search?q=Java+servlets`
-
-## Key Implementation Details
-
-### LoginServlet
-- Uses `doPost()` method to handle form submissions
-- Validates password length (< 8 characters)
-- Returns HTML response with appropriate message
-- `doGet()` redirects to login.html
-
-### RedirectServlet
-- Uses `doPost()` method to handle form submissions
-- Encodes search query for URL safety using `URLEncoder`
-- Uses `sendRedirect()` to redirect to Google Search
-- `doGet()` redirects to redirect.html
-
-### web.xml
-- Maps `/login` URL pattern to `LoginServlet`
-- Maps `/redirect` URL pattern to `RedirectServlet`
-
-## Troubleshooting
-
-**Build fails with Maven:**
-- Ensure Java 11+ is installed: `java -version`
-- Ensure Maven is installed: `mvn -version`
-- Run: `mvn clean install` (with internet connection for downloading dependencies)
-
-**Application won't start:**
-- Check if port 8080 is available
-- Verify Tomcat is running (if using manual deployment)
-- Check Tomcat logs for errors
-
-**Forms not submitting:**
-- Ensure JavaScript is enabled in browser
-- Check browser console for errors
-- Verify servlet mappings in web.xml are correct
-
-## Learning Outcomes
-
-After completing these assignments, you will understand:
-- How to create servlet classes extending `HttpServlet`
-- Handling HTTP POST requests with `doPost()` method
-- Getting request parameters with `getParameter()`
-- Generating HTML responses with `PrintWriter`
-- Using `sendRedirect()` for client-side redirects
-- URL encoding query parameters
-- Configuring servlets in web.xml
-- Building and deploying WAR files with Maven
 
