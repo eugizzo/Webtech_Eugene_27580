@@ -87,14 +87,17 @@ mvn tomcat7:run
 ### Testing Assignment 1 (Login Servlet)
 
 1. Navigate to: `http://localhost:8080/servlet-assignments/login.html`
-2. Enter a username (e.g., "john")
+2. Enter a username (e.g., "Eugene")
 3. Try two scenarios:
    - **Weak password:** Enter a password with less than 8 characters (e.g., "pass123")
      - Expected response: "Hello john, your password is weak. Try a strong one."
    - **Strong password:** Enter a password with 8 or more characters (e.g., "myPassword123")
-     - Expected response: "Welcome john"
+     - Expected response: "Welcome Eugene"
 
-     <img width="1920" height="1080" alt="Screenshot (664)" src="https://github.com/user-attachments/assets/31a35c86-861b-4b67-aa39-0f49fc7e0745" />
+     <img width="1503" height="1015" alt="Screenshot (664)" src="https://github.com/user-attachments/assets/235c78df-4185-4ecc-85f2-723191181fa2" />
+     <img width="1920" height="1000" alt="Screenshot (668)" src="https://github.com/user-attachments/assets/f7760616-6189-4cfd-87fb-a219d15493a8" />
+     <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e69d8ee1-2f5c-47c6-b226-7e806f856df6" />
+
 
 
 ### Testing Assignment 2 (Redirect Servlet)
@@ -104,4 +107,7 @@ mvn tomcat7:run
 3. Click the "Fetch (Redirect to Google)" button
 4. Expected behavior: Browser redirects to Google Search with your query
    - Example: `https://www.google.com/search?q=Java+servlets`
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/67e9c65b-f027-4d45-acdc-468f5662e633" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c152df44-8a26-436e-a50c-1af7e047829e" />
 
